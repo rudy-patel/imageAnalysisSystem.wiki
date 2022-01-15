@@ -1,8 +1,7 @@
 Welcome to the project wiki!
 
-### Workflows
+### General
 * Getting started
-* Development workflow
 
 ### Project management
 * Open questions
@@ -10,6 +9,8 @@ Welcome to the project wiki!
 ### Styles
 
 ### Documentation
+* Equipment needed
+* Hardware
 * UI mockups
 
 ### Tips and tricks
