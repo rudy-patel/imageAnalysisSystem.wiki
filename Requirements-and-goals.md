@@ -2,11 +2,11 @@
 Here is a list of requirements that will be included in the final prototype:
 * A hardware unit consisting of a **Rasberry Pi** that is equipped with **motion** and **proximity** sensors that will detect changes in the surrounding environment
 * The hardware unit will be equipped with a *moderate* resolution camera for image capture
-* The image capture will be triggered through a remote interface (web application)
-* The hardware unit will have Wi-Fi connectivity
-* The image capture system will have two modes: **fault detection** and **facial recognition**, set locally on the board
-* Image processing and/or ML algorithms will be executed in the cloud, not on the hardware
 * A web application will serve as the user interface including sensor data, captured images, outcome of the analysis, and a log of previous events
+* The image capture will be *triggered* through a remote interface (web application)
+* The hardware unit will have **Wi-Fi** connectivity
+* The image capture system will have two modes: **fault detection** and **facial recognition**, set locally on the board
+* Image processing and/or ML algorithms will be executed in the cloud
 
 ### Goals
 Here is a list of some "nice to have" improvements that *may* be included in the final prototype:
