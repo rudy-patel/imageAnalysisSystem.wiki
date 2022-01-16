@@ -4,6 +4,7 @@ Welcome to the project wiki!
 * [Getting started](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Getting-started)
 
 ### Project management
+* [Requirements + goals](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Requirements-and-goals)
 * [Open questions](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Open-questions)
 * [User story 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/User-story-101)
 
