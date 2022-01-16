@@ -5,7 +5,7 @@ A list of **open questions** for the **client**:
 * What are some good examples of **fault detection**? How would we "simulate" a flat tire to make sure the system works as expected? Are there any common types of fault detection that we should focus on?
 * What sensors do we need besides motion/proximity sensors? Should a spike in the sensor data automatically trigger and record the image at that time?
 * Are we capturing single images and then running the image/fault analysis afterwards, or does this need to be done on the live camera feed in real-time?
-* What should we focus on more, the hardware in a "low-footprint" form or a nice modern interface?
+* What should we focus our efforts on more, developing the hardware and presenting it in a "low-footprint" form or a nice modern interface?
 
 Questions for the **team**:
 * Do we want to work in sprints or just Kanban? Considering this project is pretty "waterfall", we could get away with Kanban.
