@@ -7,6 +7,7 @@ A list of **open questions** for the **client**:
 * Are we capturing single images and then running the image/fault analysis afterwards, or does this need to be done on the live camera feed in real-time?
 * What should we focus our efforts on more, developing the hardware and presenting it in a "low-footprint" form or a nice modern interface?
 * In terms of documentation (both in the code and just general usage of the product), do you have any preference on what format you'd like to see it in?
+* Should we be hosting this web application online somewhere? If so, how should we go about hosting it and buying a domain? If not, assuming `localhost` will be just fine for a prototype.
 
 Questions for the **team**:
 * Do we want to work in sprints or just Kanban? Considering this project is pretty "waterfall", we could get away with Kanban.
