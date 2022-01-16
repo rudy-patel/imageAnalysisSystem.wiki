@@ -1,7 +1,7 @@
 Welcome to the project wiki!
 
 ### General
-* [Team members]()
+* [Team members](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Team-members)
 * [Getting started](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Getting-started)
 
 ### Project management
