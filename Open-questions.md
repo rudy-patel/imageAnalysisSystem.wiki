@@ -9,6 +9,7 @@ A list of **open questions** for the **client**:
 * In terms of documentation (both in the code and just general usage of the product), do you have any preference on what format you'd like to see it in?
 * Where should we be fetching the reference images from?
 * Should we be hosting this web application online somewhere? If so, how should we go about hosting it and buying a domain? If not, assuming `localhost` will be just fine for a prototype.
+* Will the hardware to interface functionality be for a single device or do we want to have the ability to link a network of distinct cameras to the UI?
 
 Questions for the **team**:
 * Do we want to work in sprints or just Kanban? Considering this project is pretty "waterfall", we could get away with Kanban.
