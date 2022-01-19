@@ -1,7 +1,6 @@
 A list of **open questions** for the **client**:
 | Questions | Answers |
 |---|---|
-| Is there a preference on how we want to *power* the hardware? Batteries, USB?  |   |
 | Are there any components available for us to use? When can we pick those up?  |   |
 | How good does the camera need to be? Are there any **minimum resolution requirements**?  |   |
 | Should we consider the weather conditions while developing the system?  |   |
