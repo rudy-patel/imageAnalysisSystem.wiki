@@ -14,3 +14,4 @@ Here is a list of some "nice to have" improvements that *may* be included in the
 * The image capture system may be able to switch between capture modes from the web application
 * The image capture system may have an "automatic" mode, where it tries to classify both fault/facial detection together
 * Image processing and/or ML algorithms may be run locally on the hardware, if feasible
+* Allow the interface to be extendable to multiple devices in the future
