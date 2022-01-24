@@ -17,3 +17,4 @@ Here is a list of some "nice to have" improvements that *may* be included in the
 * Fault detection should be adaptable to any environment
 * Image processing and/or ML algorithms may be run locally on the hardware, if feasible
 * Allow the interface to be extendable to multiple devices in the future
+* Different camera options, zoom, pan, tilt, would be preferred.
