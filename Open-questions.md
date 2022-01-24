@@ -12,7 +12,7 @@ A list of **open questions** for the **client**:
 | In terms of documentation (both in the code and just general usage of the product), do you have any preference on what format you'd like to see it in?  |   |
 | Where should we be fetching the reference images from? | From the environment, there should be an option in the UI to take the ref pics  |
 | Should we be hosting this web application online somewhere? If so, how should we go about hosting it and buying a domain? If not, assuming `localhost` will be just fine for a prototype. | Ideally, hosting it somewhere will be nice. Buying a domain, and also hosting it somewhere. |
-| Will the hardware to interface functionality be for a single device or do we want to have the ability to link a network of distinct cameras to the UI? | |
+| Will the hardware to interface functionality be for a single device or do we want to have the ability to link a network of distinct cameras to the UI? | This would be something to strive for. |
 
 Questions for the **team**:
 * Do we want to work in sprints or just Kanban? Considering this project is pretty "waterfall", we could get away with Kanban.
