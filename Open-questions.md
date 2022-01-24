@@ -1,7 +1,7 @@
 A list of **open questions** for the **client**:
 | Questions | Answers |
 |---|---|
-| Are there any components available for us to use? When can we pick those up?  |   |
+| Are there any components available for us to use? When can we pick those up?  | Would be happy to provide hardware/economic support (domain name, hosting, etc.). Prefer to be careful with spending money, reach out to the client to order hardware/software resources. |
 | How good does the camera need to be? Are there any **minimum resolution requirements**?  | Good enough to make out people's faces |
 | Should we consider the weather conditions while developing the system?  | Reference pictures will be updated when the weather changes  |
 | Do we care about security and limiting access to the platform? Should we implement some login functionality to the web app so only *verified users* can access the hardware data?  | Yes, just a simple login.  |
