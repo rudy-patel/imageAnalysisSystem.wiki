@@ -6,7 +6,7 @@ Welcome to the project wiki!
 
 ### Project management
 * [Requirements + goals](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Requirements-and-goals)
-* [Meeting minutes]()
+* [Meeting minutes](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Meeting-minutes)
 * [Open questions](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Open-questions)
 * [User story 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/User-story-101)
 
