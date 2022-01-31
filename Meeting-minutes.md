@@ -14,3 +14,6 @@ Here, you can find a brief summary of all of our team meetings:
 * Worked with the client to discuss tradeoffs and came to an agreement on which components to order
 
 ### January 31, 2022
+* Met with TA's
+* Need to look into what ML models will work for our needs
+* Need to consult with Client about scope of Fault Recognition
