@@ -13,7 +13,7 @@ Welcome to the project wiki!
 ### Documentation
 * [Equipment needed]()
 * [Hardware]()
-* [UI mockups]()
+* [UI mockups](https://www.figma.com/files/project/48111923/Design-files?fuid=1028351699323807374)
 
 ### Tips and tricks
 * [Pull request 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Pull-Request-101)
