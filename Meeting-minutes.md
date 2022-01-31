@@ -12,3 +12,5 @@ Here, you can find a brief summary of all of our team meetings:
 * Meeting with the client to finalize components to order
 * Presented multiple options in terms of microprocessors, cameras, and batteries
 * Worked with the client to discuss tradeoffs and came to an agreement on which components to order
+
+### January 31, 2022
