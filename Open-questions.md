@@ -1,6 +1,7 @@
 A list of **open questions** for the **client**:
 | Questions | Answers |
 |---|---|
+| When new users sign up to log in, should we have some sort of verification process? Either automatic or manual? This could pose a security risk if any person is able to create an account and access the cameras. | |
 | Are there any components available for us to use? When can we pick those up?  | Would be happy to provide hardware/economic support (domain name, hosting, etc.). Prefer to be careful with spending money, reach out to the client to order hardware/software resources. |
 | How good does the camera need to be? Are there any **minimum resolution requirements**?  | Good enough to make out people's faces |
 | Should we consider the weather conditions while developing the system?  | Reference pictures will be updated when the weather changes  |
