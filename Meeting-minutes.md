@@ -16,9 +16,13 @@ Here, you can find a brief summary of all of our team meetings:
 ### January 31, 2022
 * Met with TAs
 * Need to look into what ML models will work for our needs
-* Need to consult with Client about scope of Fault Recognition
+* Need to consult with Client about the scope of Fault Recognition
 
 ### February 7, 2022
 * Created initial page, setting up Flask server
 * Ordered components via client
 * Ramping up on the web interface while blocked on hardware components
+
+### February 14, 2022
+* Completed all documentation that was due (PPD, project plan, etc.)
+* Created PPR presentation
