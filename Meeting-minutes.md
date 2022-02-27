@@ -26,3 +26,7 @@ Here, you can find a brief summary of all of our team meetings:
 ### February 14, 2022
 * Completed all documentation that was due (PPD, project plan, etc.)
 * Created PPR presentation
+
+### February 28, 2022
+* Created simple home page with navbar to allow for parallel work while we wait for the hardware
+* Beginning parallel work on the web interface
