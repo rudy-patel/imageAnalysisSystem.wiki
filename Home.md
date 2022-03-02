@@ -20,3 +20,4 @@ Welcome to the project wiki!
 * [Git 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Git-101)
 
 ### Resources
+* [Login using Flask-Login and SQLAlchemy](https://www.youtube.com/watch?v=8aTnmsDMldY)
