@@ -30,3 +30,8 @@ Here, you can find a brief summary of all of our team meetings:
 ### February 28, 2022
 * Created simple home page with navbar to allow for parallel work while we wait for the hardware
 * Beginning parallel work on the web interface
+
+### March 7, 2022
+* Implemented login functionality
+* Built out home screen according to the UI mockup
+* Actively working on implementing live stream from camera to web interface
