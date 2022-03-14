@@ -34,4 +34,10 @@ Here, you can find a brief summary of all of our team meetings:
 ### March 7, 2022
 * Implemented login functionality
 * Built out home screen according to the UI mockup
-* Actively working on implementing live stream from camera to web interface
+* Actively working on implementing live stream from the camera to web interface
+
+### March 14, 2022
+* Received hardware from our client (finally!)
+* Built out basic DB schema and relationships
+* Extracted local database to an AWS instance
+* Working proof-of-concept of live stream from the hardware unit to the web interface
