@@ -15,7 +15,6 @@ Welcome to the project wiki!
 * [Hardware]()
 * [UI mockups](https://www.figma.com/files/project/48111923/Design-files?fuid=1028351699323807374)
 * [Database](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Database)
-* [Data models in Flask](https://flask-sqlalchemy.palletsprojects.com/en/2.x/models/)
 
 ### Tips and tricks
 * [Pull request 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Pull-Request-101)
@@ -24,3 +23,4 @@ Welcome to the project wiki!
 ### Resources
 * [Login using Flask-Login and SQLAlchemy](https://www.youtube.com/watch?v=8aTnmsDMldY)
 * [Data tables with bootstrap4](https://www.youtube.com/watch?v=yGBk9Nalyq8)
+* [Data models in Flask](https://flask-sqlalchemy.palletsprojects.com/en/2.x/models/)
