@@ -22,3 +22,4 @@ Welcome to the project wiki!
 
 ### Resources
 * [Login using Flask-Login and SQLAlchemy](https://www.youtube.com/watch?v=8aTnmsDMldY)
+* [Data tables with bootstrap4](https://www.youtube.com/watch?v=yGBk9Nalyq8)
