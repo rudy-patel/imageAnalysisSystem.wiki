@@ -40,4 +40,8 @@ Here, you can find a brief summary of all of our team meetings:
 * Received hardware from our client (finally!)
 * Built out basic DB schema and relationships
 * Extracted local database to an AWS instance
-* Working proof-of-concept of live stream from the hardware unit to the web interface
+* Working proof-of-concept of the live stream from the hardware unit to the web interface
+
+### March 21, 2022
+* Finished front-end work on web interface according to UI mockup
+* Continuing working on implementing live-stream + communication between the hardware unit to the web interface
