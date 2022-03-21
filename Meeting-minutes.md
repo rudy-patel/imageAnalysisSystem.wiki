@@ -44,4 +44,5 @@ Here, you can find a brief summary of all of our team meetings:
 
 ### March 21, 2022
 * Finished front-end work on web interface according to UI mockup
-* Continuing working on implementing live-stream + communication between the hardware unit to the web interface
+* Continuing work on pulling data from AWS database to populate entries on the web interface
+* Continuing work on implementing live-stream + communication between the hardware unit to the web interface
