@@ -25,3 +25,4 @@ Welcome to the project wiki!
 * [Login using Flask-Login and SQLAlchemy](https://www.youtube.com/watch?v=8aTnmsDMldY)
 * [Data tables with bootstrap4](https://www.youtube.com/watch?v=yGBk9Nalyq8)
 * [Data models in Flask](https://flask-sqlalchemy.palletsprojects.com/en/2.x/models/)
+* [Adding flask-migrate to existing project](https://blog.miguelgrinberg.com/post/how-to-add-flask-migrate-to-an-existing-project)
