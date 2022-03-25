@@ -1,5 +1,6 @@
 ### Remaining items/questions
 * What operating systems do we need to formally support?
+* Motion detection?
 * Simple fault detection model
 * Training page back-end, generate encodings + send updated encodings to Pi
 * Online/offline status
