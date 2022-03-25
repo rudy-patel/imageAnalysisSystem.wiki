@@ -3,6 +3,7 @@
 * Simple fault detection model
 * Training page back-end
 * Generate new encodings and update models on the Pi
+* Online/offline status
 * Edit live streaming endpoint to be camera-specific
 * Add/remove camera functionality
 * New unit pairing?
