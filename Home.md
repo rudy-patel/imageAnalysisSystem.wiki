@@ -9,7 +9,7 @@ Welcome to the project wiki!
 - [ ] Add camera functionality + new unit pairing/setup
 
 ### General
-* [Team members](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Team-members)
+* [Contributors](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Team-members)
 * [Getting started](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Getting-started)
 
 ### Project management
