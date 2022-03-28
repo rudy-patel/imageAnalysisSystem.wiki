@@ -52,5 +52,5 @@ Here, you can find a brief summary of all of our team meetings:
 * Established live-stream connection from the hardware unit to the Pi
 * Pushing face detection notifications to the database successfully
 * Currently working on adding the ability to upload custom reference images
-* Continuing work on adding a simply fault detection model
+* Continuing work on adding a simple fault detection model + toggling between facial/fault detection modes
 * Nice to have: Pair a new unit and switch between cameras through the web interface
