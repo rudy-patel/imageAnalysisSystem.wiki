@@ -23,7 +23,6 @@ Welcome to the project wiki!
 * [Hardware]()
 * [UI mockups](https://www.figma.com/files/project/48111923/Design-files?fuid=1028351699323807374)
 * [Database](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Database)
-* [Database updates](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Database-updates)
 
 ### Tips and tricks
 * [Pull request 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Pull-Request-101)
