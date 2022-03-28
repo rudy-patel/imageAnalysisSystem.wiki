@@ -1,5 +1,13 @@
 Welcome to the project wiki!
 
+### Remaining items
+[] Edit live streaming endpoint to be camera-specific
+[] Training page back-end (populate list of people, send image to specific location in S3) + generating encodings on server-side + pushing updated encodings to the Pi
+[] Online/offline status
+[] Simple fault detection model + switching between models
+[] "Make Primary Camera"
+[] Add camera functionality + new unit pairing/setup
+
 ### General
 * [Team members](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Team-members)
 * [Getting started](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Getting-started)
