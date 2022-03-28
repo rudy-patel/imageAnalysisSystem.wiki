@@ -19,8 +19,7 @@ Welcome to the project wiki!
 * [User story 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/User-story-101)
 
 ### Documentation
-* [Equipment needed]()
-* [Hardware]()
+* [Hardware configuration](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Hardware-Configuration)
 * [UI mockups](https://www.figma.com/files/project/48111923/Design-files?fuid=1028351699323807374)
 * [Database 101](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Database-101)
 
