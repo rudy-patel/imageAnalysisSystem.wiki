@@ -1,6 +1,6 @@
 Welcome to the project wiki!
 
-### Remaining items
+### 🚨 Remaining items
 - [ ] Edit live streaming endpoint to be camera-specific
 - [ ] Training page back-end (populate list of people, send image to specific location in S3) + generating encodings on server-side + pushing updated encodings to the Pi
 - [ ] Online/offline status
