@@ -21,3 +21,12 @@ For the server to communicate with the database the environment variable "DB_PAS
 
 #### Image Store
 To access the S3 image storage AWS credentials must configured. This is done by placing a "config.txt" file and "credentials.txt" file in the "home/.aws/" directory. Contact bstolte@ualberta if you need these files. 
+
+### Database updates
+So you made a database schema change, how do you propagate that change to production?
+
+Using `flask_migrate`, this is relatively easy:
+1. From the root directory in your Python virtual environment, run `flask db migrate`
+2. Then, run `flask db upgrade`
+
+You're all set!
