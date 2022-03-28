@@ -46,3 +46,11 @@ Here, you can find a brief summary of all of our team meetings:
 * Finished front-end work on web interface according to UI mockup
 * Continuing work on pulling data from AWS database to populate entries on the web interface
 * Continuing work on implementing live-stream + communication between the hardware unit to the web interface
+
+
+### March 28, 2022
+* Established live-stream connection from the hardware unit to the Pi
+* Pushing face detection notifications to the database successfully
+* Currently working on adding the ability to upload custom reference images
+* Continuing work on adding a simply fault detection model
+* Nice to have: Pair a new unit and switch between cameras through the web interface
