@@ -3,7 +3,6 @@ Welcome to the project wiki!
 ### 🚨 Remaining items
 - [ ] Training page back-end (populate list of people, send image to specific location in S3) + generating encodings on server-side + pushing updated encodings to the Pi
 - [ ] Make Primary Camera functionality
-- [ ] Edit live streaming endpoint to be camera-specific?
 - [x] Add download image button on view event page
 - [ ] Simple fault detection model
 - [x] Switching between models
