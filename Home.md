@@ -6,7 +6,7 @@ Welcome to the project wiki!
 - [x] Add download image button on view event page
 - [ ] Simple fault detection model
 - [x] Switching between models
-- [ ] Nice to have: Add camera functionality + new unit pairing/setup
+- [x] Nice to have: ~~Add camera functionality + new unit pairing/setup~~
 
 ### General
 * [Contributors](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Contributors)
