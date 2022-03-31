@@ -4,7 +4,8 @@ Welcome to the project wiki!
 - [ ] Training page back-end (populate list of people, send image to specific location in S3) + generating encodings on server-side + pushing updated encodings to the Pi
 - [ ] Make Primary Camera functionality
 - [x] Add download image button on view event page
-- [ ] Simple fault detection model
+- [x] Simple fault detection model
+- [ ] tune fault detection model
 - [x] Switching between models
 - [x] Nice to have: ~~Add camera functionality + new unit pairing/setup~~
 
