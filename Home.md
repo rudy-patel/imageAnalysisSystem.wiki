@@ -4,7 +4,8 @@ Welcome to the project wiki!
 - [ ] Training: populate (or get rid of) list of people + pushing updated encodings to the Pi
 - [ ] Send fault events to database
 - [ ] Make Primary Camera functionality
-- [ ] tune fault detection model
+- [ ] Seg fault bug?
+- [ ] Tune fault detection model
 - [x] Add download image button on view event page
 - [x] Simple fault detection model
 - [x] Switching between models
