@@ -3,10 +3,8 @@ Welcome to the project wiki!
 ### 🚨 Remaining items
 - [ ] Training: populate (or get rid of) list of people
 - [ ] Running client instructions in README
-- [ ] Seg fault bug?
 - [ ] Tune fault detection model
 - [ ] Poster
-- [ ] Slides
 - [ ] Record presentation/demo
 - [ ] Final report
 - [x] Send fault events to database
