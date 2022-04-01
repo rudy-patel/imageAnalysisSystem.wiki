@@ -1,7 +1,7 @@
 Welcome to the project wiki!
 
 ### 🚨 Remaining items
-- [ ] Training: populate (or get rid of) list of people
+- [x] Training: populate (or get rid of) list of people
 - [ ] Running client instructions in README
 - [ ] Tune fault detection model
 - [ ] Poster
