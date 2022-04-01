@@ -1,12 +1,12 @@
 Welcome to the project wiki!
 
 ### 🚨 Remaining items
-- [x] Training: populate (or get rid of) list of people
 - [ ] Running client instructions in README
 - [ ] Tune fault detection model
 - [ ] Poster
 - [ ] Record presentation/demo
 - [ ] Final report
+- [x] Training: populate (or get rid of) list of people
 - [x] Send fault events to database
 - [x] Make Primary Camera functionality
 - [x] Add download image button on view event page
