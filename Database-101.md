@@ -1,18 +1,18 @@
 ### Tables
-#### `user`
-| id  |  name | email  |  password |
-|---|---|---|---|
-|  the user id |  the user's name | the user's email  | the user's password  |
+#### `users`
+| id  |  name | email  |  password | primary_camera |
+|---|---|---|---|---|
+|  the user id |  the user's name | the user's email  | the user's password  | this user's primary camera |
 
 #### `event`
-| id  |  user_id | camera_id  |  type | timestamp |
-|---|---|---|---|---|
-|  the event id |  the corresponding user id | the corresponding camera id  | the type of event/notification | the time at which this occurred |
+| id  |  user_id | camera_id  |  type | timestamp | name | image_link |
+|---|---|---|---|---|---|---|
+|  the event id |  the corresponding user id | the corresponding camera id  | the type of event/notification | the time at which this occurred | the name associated to this event (recognized face or shape) | AWS image link |
 
 #### `camera`
-| id  |  user_id | name  |  status | mode |
-|---|---|---|---|---|
-|  the camera id |  the corresponding user id | the name of the camera | the current status of the camera (online/offline) | the current mode of the camera (facial/fault) |
+| id  |  user_id | name  |  status | mode | last_heartbeat | 
+|---|---|---|---|---|---|
+|  the camera id |  the corresponding user id | the name of the camera | the current status of the camera (online/offline) | the current mode of the camera (facial/fault) | the last heartbeat received |
 
 ### Setup
 
