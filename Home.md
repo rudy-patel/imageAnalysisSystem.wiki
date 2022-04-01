@@ -1,7 +1,7 @@
 Welcome to the project wiki!
 
 ### 🚨 Remaining items
-- [ ] Training: populate (or get rid of) list of people + pushing updated encodings to the Pi
+- [ ] Training: populate (or get rid of) list of people
 - [x] Send fault events to database
 - [x] Make Primary Camera functionality
 - [ ] Seg fault bug?
