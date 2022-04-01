@@ -6,6 +6,7 @@ Welcome to the project wiki!
 - [x] Make Primary Camera functionality
 - [ ] Running client instructions in README
 - [ ] Seg fault bug?
+- [ ] Extract out important wiki pages into `/docs` directory
 - [ ] Tune fault detection model
 - [x] Add download image button on view event page
 - [x] Simple fault detection model
