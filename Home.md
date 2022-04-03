@@ -2,7 +2,7 @@ Welcome to the project wiki!
 
 ### 🚨 Remaining items
 - [ ] Running client instructions in README
-- [ ] Tune fault detection model
+- [x] Tune fault detection model
 - [ ] Poster
 - [ ] Record presentation/demo
 - [ ] Final report
