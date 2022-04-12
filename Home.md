@@ -1,20 +1,5 @@
 Welcome to the project wiki!
 
-### 🚨 Remaining items
-- [ ] Running client instructions in README
-- [x] Tune fault detection model
-- [ ] Poster
-- [ ] Record presentation/demo
-- [ ] Final report
-- [x] Training: populate (or get rid of) list of people
-- [x] Send fault events to database
-- [x] Make Primary Camera functionality
-- [x] Add download image button on view event page
-- [x] Simple fault detection model
-- [x] Switching between models
-- [x] Extract out important wiki pages into `/docs` directory
-- [x] Nice to have: ~~Add camera functionality + new unit pairing/setup~~
-
 ### General
 * [Contributors](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Contributors)
 * [Getting started](https://github.com/rudy-patel/imageAnalysisSystem/wiki/Getting-started)
